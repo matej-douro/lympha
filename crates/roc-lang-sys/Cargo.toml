@@ -6,9 +6,5 @@ publish.workspace = true
 license.workspace = true
 repository.workspace = true
 description = "Raw FFI bindings to the Roc compiler embedding API"
-build = "build.rs"
 links = "roc_lang"
 include = ["build.rs", "Cargo.toml", "include/**", "src/**", "zig/**"]
-
-[lib]
-path = "src/lib.rs"

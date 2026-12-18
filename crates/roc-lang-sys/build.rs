@@ -24,7 +24,6 @@ fn zig_target() -> Option<String> {
 }
 
 fn main() {
-    println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-changed=zig/build.zig");
     println!("cargo:rerun-if-changed=zig/build.zig.zon");
     println!("cargo:rerun-if-changed=zig/src");
