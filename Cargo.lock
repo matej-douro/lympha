@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
+name = "roc-lang"
+version = "0.1.0"
+dependencies = [
+ "roc-lang-sys",
+]
+
+[[package]]
 name = "roc-lang-sys"
 version = "0.1.0"
