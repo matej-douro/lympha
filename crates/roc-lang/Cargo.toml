@@ -1,0 +1,11 @@
+[package]
+name = "roc-lang"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Safe Rust API for embedding the Roc compiler"
+
+[dependencies]
+roc-lang-sys = { path = "../roc-lang-sys" }
