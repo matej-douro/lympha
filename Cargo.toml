@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = []
+members = ["crates/roc-lang-sys"]
 
 [workspace.package]
 edition = "2024"

@@ -1,0 +1,10 @@
+[package]
+name = "roc-lang-sys"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Raw FFI bindings to the Roc compiler embedding API"
+links = "roc_lang"
+include = ["build.rs", "Cargo.toml", "src/**", "zig/**"]
